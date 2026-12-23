@@ -1,0 +1,2200 @@
+/* =========================================================
+   VARIÁVEIS
+========================================================= */
+
+:root {
+
+    --black: #000000;
+
+    --dark-blue: #071525;
+
+    --blue-dark: #0b2b59;
+
+    --blue: #0767e8;
+
+    --blue-light: #1598ff;
+
+    --white: #ffffff;
+
+    --gray: #aeb9c7;
+
+    --gray-light: #dce4ed;
+
+    --border: rgba(255, 255, 255, 0.10);
+
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background: var(--black);
+
+    color: var(--white);
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================================
+   IMAGENS
+========================================================= */
+
+img {
+
+    max-width: 100%;
+
+    display: block;
+
+}
+
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+
+}
+
+
+/* =========================================================
+   BOTÕES
+========================================================= */
+
+button {
+
+    font-family: inherit;
+
+}
+
+
+/* =========================================================
+   CONTAINER PRINCIPAL
+========================================================= */
+
+.container {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+}
+
+
+/* =========================================================
+   SEÇÕES
+========================================================= */
+
+.section {
+
+    padding: 100px 0;
+
+}
+
+
+
+/* =========================================================
+   BOTÕES GERAIS
+========================================================= */
+
+.button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--blue),
+            var(--blue-light)
+        );
+
+    color: var(--white);
+
+    padding: 15px 25px;
+
+    border-radius: 5px;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+
+}
+
+
+.button:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 30px
+        rgba(0, 103, 232, 0.30);
+
+}
+
+
+/* =========================================================
+   BOTÃO COM BORDA
+========================================================= */
+
+.button-outline {
+
+    background: transparent;
+
+    border: 1px solid var(--blue);
+
+}
+
+
+.button-outline:hover {
+
+    background: var(--blue);
+
+}
+
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.header {
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    z-index: 1000;
+
+    background:
+        rgba(0, 0, 0, 0.96);
+
+    border-bottom:
+        1px solid var(--border);
+
+}
+
+
+/* =========================================================
+   CONTAINER DO HEADER
+========================================================= */
+
+.header-container {
+
+    position: relative;
+
+    height: 78px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+}
+
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.logo {
+
+    width: 190px;
+
+    flex-shrink: 0;
+
+}
+
+
+.logo img {
+
+    width: 100%;
+
+    height: auto;
+
+    max-height: 62px;
+
+    object-fit: contain;
+
+    object-position: left center;
+
+}
+
+
+
+/* =========================================================
+   MENU
+========================================================= */
+
+.nav {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+}
+
+
+.nav a {
+
+    color: var(--gray-light);
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition:
+        color 0.3s ease;
+
+}
+
+
+.nav a:hover {
+
+    color: var(--blue-light);
+
+}
+
+
+
+/* =========================================================
+   BOTÃO DO MENU MOBILE
+========================================================= */
+
+.menu-button {
+
+    display: none;
+
+    background: transparent;
+
+    border: none;
+
+    color: var(--white);
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+}
+
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+
+    min-height: 760px;
+
+    height: 100vh;
+
+    max-height: 900px;
+
+    display: flex;
+
+    align-items: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.98),
+            rgba(0, 0, 0, 0.72),
+            rgba(0, 0, 0, 0.42)
+        ),
+
+        url("../img/hero.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+
+/* =========================================================
+   CONTEÚDO DO HERO
+========================================================= */
+
+.hero-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 720px;
+
+    padding-top: 70px;
+
+}
+
+
+
+/* =========================================================
+   TEXTO PEQUENO DO HERO
+========================================================= */
+
+.hero-subtitle {
+
+    color: var(--blue-light);
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.hero-subtitle span {
+
+    color: var(--white);
+
+    margin: 0 4px;
+
+}
+
+
+
+/* =========================================================
+   TÍTULO PRINCIPAL
+========================================================= */
+
+.hero h1 {
+
+    font-size:
+        clamp(
+            45px,
+            6vw,
+            76px
+        );
+
+    line-height: 0.99;
+
+    text-transform: uppercase;
+
+    letter-spacing: -2px;
+
+    margin-bottom: 28px;
+
+}
+
+
+.hero h1 span {
+
+    display: block;
+
+    color: var(--blue-light);
+
+}
+
+
+
+/* =========================================================
+   TEXTO DO HERO
+========================================================= */
+
+.hero-text {
+
+    max-width: 620px;
+
+    color: var(--gray-light);
+
+    font-size: 18px;
+
+    margin-bottom: 35px;
+
+}
+
+
+
+/* =========================================================
+   BOTÕES DO HERO
+========================================================= */
+
+.hero-buttons {
+
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+}
+
+
+
+/* =========================================================
+   TÍTULOS DAS SEÇÕES
+========================================================= */
+
+.section-title {
+
+    text-align: center;
+
+    margin-bottom: 55px;
+
+}
+
+
+.section-title p {
+
+    color: var(--blue-light);
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.section-title h2 {
+
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    font-size:
+        clamp(
+            30px,
+            4vw,
+            46px
+        );
+
+    line-height: 1.15;
+
+    text-transform: uppercase;
+
+}
+
+
+.section-title h2 span {
+
+    color: var(--blue-light);
+
+}
+
+
+.title-line {
+
+    width: 55px;
+
+    height: 3px;
+
+    background: var(--blue-light);
+
+    margin: 20px auto 0;
+
+}
+
+
+
+/* =========================================================
+   SERVIÇOS
+========================================================= */
+
+.services {
+
+    background: var(--black);
+
+}
+
+
+
+/* =========================================================
+   GRID DOS SERVIÇOS
+========================================================= */
+
+/*
+   São usadas 8 colunas internas.
+
+   Cada card ocupa 2 colunas.
+
+   Assim:
+
+   Linha 1:
+   4 cards
+
+   Linha 2:
+   3 cards centralizados
+*/
+
+.services-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(8, 1fr);
+
+    gap: 18px;
+
+}
+
+
+
+/* =========================================================
+   CARD DE SERVIÇO
+========================================================= */
+
+.service-card {
+
+    grid-column: span 2;
+
+    min-height: 370px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(8, 25, 45, 0.98),
+            rgba(4, 14, 26, 0.98)
+        );
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+
+/* =========================================================
+   SEGUNDA LINHA CENTRALIZADA
+========================================================= */
+
+/*
+   5º card:
+   Rede de dados
+*/
+
+.service-card:nth-child(5) {
+
+    grid-column:
+        2 / span 2;
+
+}
+
+
+/*
+   6º card:
+   Central de incêndio
+*/
+
+.service-card:nth-child(6) {
+
+    grid-column:
+        4 / span 2;
+
+}
+
+
+/*
+   7º card:
+   Vídeo porteiro
+*/
+
+.service-card:nth-child(7) {
+
+    grid-column:
+        6 / span 2;
+
+}
+
+
+
+/* =========================================================
+   EFEITO NO CARD
+========================================================= */
+
+.service-card:hover {
+
+    transform:
+        translateY(-8px);
+
+    border-color:
+        var(--blue-light);
+
+    box-shadow:
+        0 20px 45px
+        rgba(0, 103, 232, 0.18);
+
+}
+
+
+
+/* =========================================================
+   FOTO DO SERVIÇO
+========================================================= */
+
+.service-image {
+
+    width: 100%;
+
+    height: 185px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    flex-shrink: 0;
+
+    background:
+        var(--dark-blue);
+
+}
+
+
+
+/* =========================================================
+   IMAGEM
+========================================================= */
+
+.service-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition:
+        transform 0.45s ease,
+        filter 0.45s ease;
+
+}
+
+
+
+/* =========================================================
+   SOMBRA SOBRE A IMAGEM
+========================================================= */
+
+.service-image::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    bottom: 0;
+
+    height: 55%;
+
+    background:
+        linear-gradient(
+            to bottom,
+            transparent,
+            rgba(4, 14, 26, 0.72)
+        );
+
+    pointer-events: none;
+
+}
+
+
+
+/* =========================================================
+   ZOOM DA IMAGEM
+========================================================= */
+
+.service-card:hover
+.service-image img {
+
+    transform:
+        scale(1.06);
+
+    filter:
+        brightness(1.08);
+
+}
+
+
+
+/* =========================================================
+   TÍTULO DO SERVIÇO
+========================================================= */
+
+.service-card h3 {
+
+    position: relative;
+
+    padding:
+        22px
+        22px
+        0;
+
+    color: var(--white);
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    line-height: 1.3;
+
+    text-transform: uppercase;
+
+    margin-bottom: 12px;
+
+}
+
+
+
+/* =========================================================
+   LINHA AZUL DO TÍTULO
+========================================================= */
+
+.service-card h3::after {
+
+    content: "";
+
+    display: block;
+
+    width: 32px;
+
+    height: 2px;
+
+    margin-top: 10px;
+
+    background:
+        var(--blue-light);
+
+    transition:
+        width 0.3s ease;
+
+}
+
+
+.service-card:hover
+h3::after {
+
+    width: 55px;
+
+}
+
+
+
+/* =========================================================
+   DESCRIÇÃO DOS SERVIÇOS
+========================================================= */
+
+.service-card p {
+
+    padding:
+        0
+        22px
+        25px;
+
+    color: var(--gray);
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+}
+
+
+
+/* =========================================================
+   DIFERENCIAIS
+========================================================= */
+
+.differentials {
+
+    background:
+        linear-gradient(
+            180deg,
+            #06111e,
+            #071525
+        );
+
+}
+
+
+
+/* =========================================================
+   GRID DOS DIFERENCIAIS
+========================================================= */
+
+.differentials-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+}
+
+
+
+/* =========================================================
+   CADA DIFERENCIAL
+========================================================= */
+
+.differential {
+
+    text-align: center;
+
+    padding:
+        30px
+        25px;
+
+    border-right:
+        1px solid var(--border);
+
+    border-bottom:
+        1px solid var(--border);
+
+}
+
+
+.differential:nth-child(3n) {
+
+    border-right: none;
+
+}
+
+
+.differential:nth-child(n + 4) {
+
+    border-bottom: none;
+
+}
+
+
+
+/* =========================================================
+   ÍCONE DOS DIFERENCIAIS
+========================================================= */
+
+.differential-icon {
+
+    font-size: 35px;
+
+    margin-bottom: 12px;
+
+}
+
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.differential strong {
+
+    display: block;
+
+    color: var(--blue-light);
+
+    font-size: 12px;
+
+    margin-bottom: 7px;
+
+}
+
+
+
+/* =========================================================
+   TÍTULO
+========================================================= */
+
+.differential h3 {
+
+    font-size: 18px;
+
+    margin-bottom: 8px;
+
+}
+
+
+
+/* =========================================================
+   TEXTO
+========================================================= */
+
+.differential p {
+
+    color: var(--gray);
+
+    font-size: 13px;
+
+}
+
+
+
+/* =========================================================
+   SOBRE
+========================================================= */
+
+.about {
+
+    background: var(--black);
+
+}
+
+
+
+/* =========================================================
+   CONTAINER SOBRE
+========================================================= */
+
+.about-container {
+
+    display: grid;
+
+    grid-template-columns:
+        1.2fr
+        0.8fr;
+
+    align-items: center;
+
+    gap: 80px;
+
+}
+
+
+
+/* =========================================================
+   LABEL DA SEÇÃO
+========================================================= */
+
+.section-label {
+
+    color: var(--blue-light);
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+/* =========================================================
+   TÍTULO SOBRE
+========================================================= */
+
+.about-content h2 {
+
+    font-size:
+        clamp(
+            34px,
+            5vw,
+            58px
+        );
+
+    line-height: 1.05;
+
+    text-transform: uppercase;
+
+    margin-bottom: 28px;
+
+}
+
+
+.about-content h2 span {
+
+    color: var(--blue-light);
+
+}
+
+
+
+/* =========================================================
+   TEXTO SOBRE
+========================================================= */
+
+.about-content p {
+
+    color: var(--gray);
+
+    font-size: 15px;
+
+    margin-bottom: 17px;
+
+}
+
+
+
+/* =========================================================
+   CAIXA LATERAL
+========================================================= */
+
+.about-box {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+
+}
+
+
+.about-box div {
+
+    padding: 27px;
+
+    background:
+        var(--dark-blue);
+
+    border-left:
+        3px solid var(--blue);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+
+}
+
+
+.about-box div:hover {
+
+    transform:
+        translateX(5px);
+
+    background:
+        #0a1c30;
+
+}
+
+
+.about-box strong {
+
+    display: block;
+
+    font-size: 20px;
+
+}
+
+
+.about-box span {
+
+    color: var(--gray);
+
+    font-size: 13px;
+
+}
+
+
+
+/* =========================================================
+   CTA AZUL
+========================================================= */
+
+.cta {
+
+    padding: 45px 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0644a3,
+            #087cff
+        );
+
+}
+
+
+
+/* =========================================================
+   CONTEÚDO CTA
+========================================================= */
+
+.cta-content {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+
+}
+
+
+
+/* =========================================================
+   LOGO CTA
+========================================================= */
+
+.cta-logo {
+
+    width: 190px;
+
+    flex-shrink: 0;
+
+}
+
+
+.cta-logo img {
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+}
+
+
+
+/* =========================================================
+   TEXTO CTA
+========================================================= */
+
+.cta-text {
+
+    flex: 1;
+
+}
+
+
+.cta-text > p:first-child {
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.cta-text h2 {
+
+    font-size:
+        clamp(
+            25px,
+            4vw,
+            38px
+        );
+
+    line-height: 1.1;
+
+    text-transform: uppercase;
+
+    margin: 5px 0 8px;
+
+}
+
+
+.cta-text h2 span {
+
+    color: var(--white);
+
+}
+
+
+
+/* =========================================================
+   BOTÃO CTA
+========================================================= */
+
+.cta-button {
+
+    background: var(--white);
+
+    color: var(--blue-dark);
+
+}
+
+
+.cta-button:hover {
+
+    background: #eaf4ff;
+
+}
+
+
+
+/* =========================================================
+   CONTATO
+========================================================= */
+
+.contact {
+
+    background: var(--black);
+
+}
+
+
+
+/* =========================================================
+   GRID CONTATO
+========================================================= */
+
+.contact-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+
+}
+
+
+
+/* =========================================================
+   CARD DE CONTATO
+========================================================= */
+
+.contact-card {
+
+    min-height: 260px;
+
+    padding:
+        35px
+        25px;
+
+    text-align: center;
+
+    background:
+        var(--dark-blue);
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 8px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+.contact-card:hover {
+
+    transform:
+        translateY(-5px);
+
+    border-color:
+        var(--blue);
+
+    box-shadow:
+        0 15px 35px
+        rgba(0, 103, 232, 0.12);
+
+}
+
+
+
+/* =========================================================
+   ÍCONE CONTATO
+========================================================= */
+
+.contact-icon {
+
+    width: 65px;
+
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        var(--blue);
+
+    font-size: 30px;
+
+    margin-bottom: 17px;
+
+}
+
+
+
+/* =========================================================
+   TÍTULO CONTATO
+========================================================= */
+
+.contact-card h3 {
+
+    font-size: 17px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+/* =========================================================
+   LINKS TELEFÔNICOS
+========================================================= */
+
+.contact-card
+> a:not(.button) {
+
+    color: var(--gray-light);
+
+    font-weight: 600;
+
+    margin: 3px 0;
+
+}
+
+
+
+/* =========================================================
+   TEXTO CONTATO
+========================================================= */
+
+.contact-card p {
+
+    color: var(--gray);
+
+    font-size: 13px;
+
+    max-width: 280px;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+/* =========================================================
+   WHATSAPP
+========================================================= */
+
+.whatsapp-icon {
+
+    background: #168c45;
+
+}
+
+
+
+/* =========================================================
+   INSTAGRAM
+========================================================= */
+
+.instagram-icon {
+
+    background:
+        linear-gradient(
+            135deg,
+            #5b2cff,
+            #e1306c,
+            #ff9f00
+        );
+
+}
+
+
+.instagram-button {
+
+    background:
+        linear-gradient(
+            135deg,
+            #7b35ff,
+            #d52f78
+        );
+
+}
+
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+
+    background: var(--black);
+
+    border-top:
+        1px solid var(--border);
+
+    padding-top: 60px;
+
+}
+
+
+
+/* =========================================================
+   CONTEÚDO FOOTER
+========================================================= */
+
+.footer-content {
+
+    display: grid;
+
+    grid-template-columns:
+        1.7fr
+        1fr
+        1fr
+        1.2fr;
+
+    gap: 45px;
+
+    padding-bottom: 50px;
+
+}
+
+
+
+/* =========================================================
+   LOGO FOOTER
+========================================================= */
+
+.footer-logo {
+
+    display: block;
+
+    width: 175px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.footer-logo img {
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+}
+
+
+
+/* =========================================================
+   TÍTULOS FOOTER
+========================================================= */
+
+.footer h3 {
+
+    font-size: 14px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+/* =========================================================
+   TEXTO FOOTER
+========================================================= */
+
+.footer p {
+
+    color: var(--gray);
+
+    font-size: 13px;
+
+}
+
+
+
+/* =========================================================
+   LINKS FOOTER
+========================================================= */
+
+.footer-content
+> div
+> a:not(.footer-logo) {
+
+    display: block;
+
+    color: var(--gray);
+
+    font-size: 13px;
+
+    margin: 8px 0;
+
+    transition:
+        color 0.3s ease;
+
+}
+
+
+.footer-content
+> div
+> a:not(.footer-logo):hover {
+
+    color: var(--blue-light);
+
+}
+
+
+
+/* =========================================================
+   INSTAGRAM FOOTER
+========================================================= */
+
+.footer-instagram {
+
+    color:
+        var(--blue-light) !important;
+
+}
+
+
+
+/* =========================================================
+   PARTE INFERIOR DO FOOTER
+========================================================= */
+
+.footer-bottom {
+
+    border-top:
+        1px solid var(--border);
+
+    padding:
+        20px
+        5%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+}
+
+
+.footer-bottom p {
+
+    margin: 0;
+
+}
+
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+
+    /* =====================================================
+       MENU
+    ====================================================== */
+
+    .nav {
+
+        gap: 18px;
+
+    }
+
+
+
+    /* =====================================================
+       SERVIÇOS
+    ====================================================== */
+
+    /*
+       No tablet usamos 2 cards por linha.
+    */
+
+    .services-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    /*
+       Retiramos a posição personalizada
+       usada no computador.
+    */
+
+    .service-card {
+
+        grid-column:
+            auto !important;
+
+    }
+
+
+    /*
+       Como são 7 cards,
+       o último fica centralizado.
+    */
+
+    .service-card:last-child {
+
+        grid-column:
+            1 / -1 !important;
+
+        width:
+            calc(50% - 9px);
+
+        justify-self: center;
+
+    }
+
+
+    .service-image {
+
+        height: 210px;
+
+    }
+
+
+
+    /* =====================================================
+       FOOTER
+    ====================================================== */
+
+    .footer-content {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+
+/* =========================================================
+   MOBILE / MENU
+========================================================= */
+
+@media (max-width: 800px) {
+
+
+    /* =====================================================
+       HEADER
+    ====================================================== */
+
+    .header-container {
+
+        height: 72px;
+
+    }
+
+
+    .logo {
+
+        width: 155px;
+
+    }
+
+    .logo img {
+
+        max-height: 54px;
+
+    }
+
+
+
+    /* =====================================================
+       MENU MOBILE
+    ====================================================== */
+
+    .nav {
+
+        display: none;
+
+        position: absolute;
+
+        top: 72px;
+
+        left: 0;
+
+        width: 100%;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 22px;
+
+        padding: 25px;
+
+        background:
+            rgba(0, 0, 0, 0.98);
+
+        border-bottom:
+            1px solid var(--border);
+
+    }
+
+
+    /*
+       Essa classe é adicionada
+       pelo JavaScript.
+    */
+
+    .nav.active {
+
+        display: flex;
+
+    }
+
+
+    .menu-button {
+
+        display: block;
+
+    }
+
+
+    .button-header {
+
+        display: none;
+
+    }
+
+
+
+    /* =====================================================
+       SOBRE
+    ====================================================== */
+
+    .about-container {
+
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+
+    }
+
+
+
+    /* =====================================================
+       CONTATO
+    ====================================================== */
+
+    .contact-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+
+    /* =====================================================
+       CTA
+    ====================================================== */
+
+    .cta-content {
+
+        flex-wrap: wrap;
+
+    }
+
+}
+
+
+
+/* =========================================================
+   CELULAR
+========================================================= */
+
+@media (max-width: 600px) {
+
+
+    /* =====================================================
+       CONTAINER
+    ====================================================== */
+
+    .container {
+
+        width: 92%;
+
+    }
+
+
+
+    /* =====================================================
+       SEÇÕES
+    ====================================================== */
+
+    .section {
+
+        padding:
+            70px
+            0;
+
+    }
+
+
+
+    /* =====================================================
+       HERO
+    ====================================================== */
+
+    .hero {
+
+        min-height: 700px;
+
+        height: auto;
+
+        background-position:
+            center;
+
+    }
+
+
+    .hero-content {
+
+        padding:
+            120px
+            0
+            80px;
+
+    }
+
+
+    .hero-subtitle {
+
+        font-size: 11px;
+
+        line-height: 1.8;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 42px;
+
+        letter-spacing: -1px;
+
+    }
+
+
+    .hero-text {
+
+        font-size: 16px;
+
+    }
+
+
+
+    /* =====================================================
+       BOTÕES HERO
+    ====================================================== */
+
+    .hero-buttons {
+
+        flex-direction: column;
+
+    }
+
+
+    .hero-buttons
+    .button {
+
+        width: 100%;
+
+    }
+
+
+
+    /* =====================================================
+       TÍTULO DAS SEÇÕES
+    ====================================================== */
+
+    .section-title {
+
+        margin-bottom: 40px;
+
+    }
+
+
+    .section-title h2 {
+
+        font-size: 30px;
+
+    }
+
+
+
+    /* =====================================================
+       SERVIÇOS
+    ====================================================== */
+
+    /*
+       Um card por linha.
+    */
+
+    .services-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+
+    }
+
+
+    /*
+       Todos ocupam a largura inteira.
+    */
+
+    .service-card {
+
+        grid-column:
+            auto !important;
+
+        width: 100%;
+
+        min-height: auto;
+
+    }
+
+
+    /*
+       Remove o comportamento especial
+       do último card do tablet.
+    */
+
+    .service-card:last-child {
+
+        grid-column:
+            auto !important;
+
+        width: 100%;
+
+    }
+
+
+    .service-image {
+
+        height: 220px;
+
+    }
+
+
+    .service-card h3 {
+
+        padding:
+            20px
+            20px
+            0;
+
+        font-size: 17px;
+
+    }
+
+
+    .service-card p {
+
+        padding:
+            0
+            20px
+            24px;
+
+    }
+
+
+
+    /* =====================================================
+       DIFERENCIAIS
+    ====================================================== */
+
+    .differentials-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .differential {
+
+        border-right: none;
+
+        border-bottom:
+            1px solid var(--border);
+
+    }
+
+
+    .differential:nth-child(n + 4) {
+
+        border-bottom:
+            1px solid var(--border);
+
+    }
+
+
+    .differential:last-child {
+
+        border-bottom: none;
+
+    }
+
+
+
+    /* =====================================================
+       CONTATO
+    ====================================================== */
+
+    .contact-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+
+    /* =====================================================
+       CTA
+    ====================================================== */
+
+    .cta-content {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+
+    .cta-logo {
+
+        width: 190px;
+
+    }
+
+
+    .cta-button {
+
+        width: 100%;
+
+    }
+
+
+
+    /* =====================================================
+       FOOTER
+    ====================================================== */
+
+    .footer-content {
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+    }
+
+
+    .footer-bottom {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+}
